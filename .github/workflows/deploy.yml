@@ -25,11 +25,9 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: $
-{{ steps.deployment.outputs.page_url}}
+      url: ${{ steps.deployment.outputs.page_url}}
     steps:
       - name: Deployment
         id: deployment
-        users:
-actions/deployment-pages@v5
+        uses: actions/deploy-pages@v5
   
